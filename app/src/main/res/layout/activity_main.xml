@@ -10,7 +10,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Hello GitHub my name is avishag!"
+        android:text="Hello GitHub my name is avishag1!"
  />
 
 </LinearLayout>
